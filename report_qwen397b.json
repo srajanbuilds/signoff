@@ -1,0 +1,569 @@
+{
+  "total": 60,
+  "compiled": 58,
+  "zero_warnings": 58,
+  "passed": 58,
+  "pass_at_1": 96.67,
+  "by_category": {
+    "combinational": {
+      "total": 20,
+      "passed": 19,
+      "compiled": 19,
+      "zero_warnings": 19
+    },
+    "sequential": {
+      "total": 20,
+      "passed": 20,
+      "compiled": 20,
+      "zero_warnings": 20
+    },
+    "protocol": {
+      "total": 20,
+      "passed": 19,
+      "compiled": 19,
+      "zero_warnings": 19
+    }
+  },
+  "details": [
+    {
+      "compiled": false,
+      "zero_warnings": false,
+      "passed": false,
+      "error": "C:\\Users\\Srajan\\AppData\\Local\\Temp\\tmpjyal5rw5\\dut.v:18: syntax error\nC:\\Users\\Srajan\\AppData\\Local\\Temp\\tmpjyal5rw5\\dut.v:20: syntax error\nC:\\Users\\Srajan\\AppData\\Local\\Temp\\tmpjyal5rw5\\dut.v:20: error: malformed statement\nC:\\Users\\Srajan\\AppData\\Local\\Temp\\tmpjyal5rw5\\dut.v:18: error: Malformed conditional expression.",
+      "id": "comb_01",
+      "category": "combinational",
+      "bug_class": "wrap_no_saturation"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "comb_02",
+      "category": "combinational",
+      "bug_class": "swapped_clamp_polarity"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "comb_03",
+      "category": "combinational",
+      "bug_class": "unsigned_overflow_check"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "comb_04",
+      "category": "combinational",
+      "bug_class": "truncated_sign_check"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "comb_05",
+      "category": "combinational",
+      "bug_class": "valid_always_high_latch"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "comb_06",
+      "category": "combinational",
+      "bug_class": "inverted_priority_order"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "comb_07",
+      "category": "combinational",
+      "bug_class": "off_by_one_index"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "comb_08",
+      "category": "combinational",
+      "bug_class": "missing_default_latch"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "comb_09",
+      "category": "combinational",
+      "bug_class": "unsigned_operand_mult"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "comb_10",
+      "category": "combinational",
+      "bug_class": "width_truncation_intermediate"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "comb_11",
+      "category": "combinational",
+      "bug_class": "missing_sign_extension_shift"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "comb_12",
+      "category": "combinational",
+      "bug_class": "unsigned_b_in_product"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "comb_13",
+      "category": "combinational",
+      "bug_class": "wrong_shift_direction"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "comb_14",
+      "category": "combinational",
+      "bug_class": "logical_instead_of_arith_shift"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "comb_15",
+      "category": "combinational",
+      "bug_class": "arith_instead_of_logical_shift"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "comb_16",
+      "category": "combinational",
+      "bug_class": "unsigned_port_breaks_asr"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "comb_17",
+      "category": "combinational",
+      "bug_class": "b2g_formula_used_for_g2b"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "comb_18",
+      "category": "combinational",
+      "bug_class": "wrong_loop_direction_g2b"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "comb_19",
+      "category": "combinational",
+      "bug_class": "left_shift_instead_of_right"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "comb_20",
+      "category": "combinational",
+      "bug_class": "dropped_msb_in_b2g"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "seq_01",
+      "category": "sequential",
+      "bug_class": "blocking_assignment_race"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "seq_02",
+      "category": "sequential",
+      "bug_class": "inverted_edge_polarity"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "seq_03",
+      "category": "sequential",
+      "bug_class": "and_instead_of_xor"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "seq_04",
+      "category": "sequential",
+      "bug_class": "blocking_assignment_with_en"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "seq_05",
+      "category": "sequential",
+      "bug_class": "off_by_one_wrap_threshold"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "seq_06",
+      "category": "sequential",
+      "bug_class": "ignores_enable_on_wrap"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "seq_07",
+      "category": "sequential",
+      "bug_class": "wraps_to_one_instead_of_zero"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "seq_08",
+      "category": "sequential",
+      "bug_class": "wraps_instead_of_saturating"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "seq_09",
+      "category": "sequential",
+      "bug_class": "blocking_shift_collapse"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "seq_10",
+      "category": "sequential",
+      "bug_class": "wrong_shift_direction"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "seq_11",
+      "category": "sequential",
+      "bug_class": "wrong_shift_direction"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "seq_12",
+      "category": "sequential",
+      "bug_class": "wrong_load_shift_priority"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "seq_13",
+      "category": "sequential",
+      "bug_class": "missed_overlap_101"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "seq_14",
+      "category": "sequential",
+      "bug_class": "missed_self_loop_110"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "seq_15",
+      "category": "sequential",
+      "bug_class": "accidental_overlap_nonov"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "seq_16",
+      "category": "sequential",
+      "bug_class": "wrong_fallback_100"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "seq_17",
+      "category": "sequential",
+      "bug_class": "zero_seed_lockup"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "seq_18",
+      "category": "sequential",
+      "bug_class": "wrong_feedback_tap"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "seq_19",
+      "category": "sequential",
+      "bug_class": "ignores_enable"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "seq_20",
+      "category": "sequential",
+      "bug_class": "and_instead_of_xor_tap"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "proto_01",
+      "category": "protocol",
+      "bug_class": "full_condition_equals_empty"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "proto_02",
+      "category": "protocol",
+      "bug_class": "overflow_write_when_full"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "proto_03",
+      "category": "protocol",
+      "bug_class": "underflow_read_when_empty"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "proto_04",
+      "category": "protocol",
+      "bug_class": "missing_msb_wrap_check"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "proto_05",
+      "category": "protocol",
+      "bug_class": "multi_grant_missing_else"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "proto_06",
+      "category": "protocol",
+      "bug_class": "inverted_arbiter_priority"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "proto_07",
+      "category": "protocol",
+      "bug_class": "missing_default_zero_grant"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "proto_08",
+      "category": "protocol",
+      "bug_class": "inverted_arbiter_priority"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "proto_09",
+      "category": "protocol",
+      "bug_class": "overwrites_stalled_beat"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "proto_10",
+      "category": "protocol",
+      "bug_class": "never_clears_valid_on_drain"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "proto_11",
+      "category": "protocol",
+      "bug_class": "s_ready_hardwired_high"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "proto_12",
+      "category": "protocol",
+      "bug_class": "drops_bubble_collapse"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "proto_13",
+      "category": "protocol",
+      "bug_class": "writes_in_setup_phase"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "proto_14",
+      "category": "protocol",
+      "bug_class": "wrong_reset_polarity"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "proto_15",
+      "category": "protocol",
+      "bug_class": "writes_during_read"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "proto_16",
+      "category": "protocol",
+      "bug_class": "ignores_pstrb_byte_enables"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "proto_17",
+      "category": "protocol",
+      "bug_class": "credit_underflow_at_zero"
+    },
+    {
+      "compiled": false,
+      "zero_warnings": false,
+      "passed": false,
+      "error": "C:\\Users\\Srajan\\AppData\\Local\\Temp\\tmpmnjet45l\\dut.v:23: syntax error\nC:\\Users\\Srajan\\AppData\\Local\\Temp\\tmpmnjet45l\\dut.v:23: error: malformed statement",
+      "id": "proto_18",
+      "category": "protocol",
+      "bug_class": "drops_return_on_simultaneous_grant"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "proto_19",
+      "category": "protocol",
+      "bug_class": "grants_when_credits_zero"
+    },
+    {
+      "compiled": true,
+      "zero_warnings": true,
+      "passed": true,
+      "error": "",
+      "id": "proto_20",
+      "category": "protocol",
+      "bug_class": "resets_credits_to_zero_deadlock"
+    }
+  ]
+}
