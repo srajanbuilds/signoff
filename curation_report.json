@@ -1,0 +1,31 @@
+{
+  "raw_rows": 6000,
+  "deduplicated_rows": 6000,
+  "duplicates_removed": 0,
+  "counts": {
+    "clean": 5646,
+    "warning": 45,
+    "compile_fail": 272,
+    "format_fail": 37
+  },
+  "zero_warning_rate_pct": 94.1,
+  "per_batch": {
+    "batch1_comb_arith": {
+      "total": 2000,
+      "clean": 1909
+    },
+    "batch2_seq_fsm": {
+      "total": 2000,
+      "clean": 1943
+    },
+    "batch3_subsystems": {
+      "total": 2000,
+      "clean": 1794
+    }
+  },
+  "post_audit": {
+    "meta_leakage_removed": 89,
+    "noop_fixes_removed": 26,
+    "final_clean_rows": 5531
+  }
+}

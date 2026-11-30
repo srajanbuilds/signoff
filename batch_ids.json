@@ -1,0 +1,17 @@
+{
+  "batch1_comb_arith": {
+    "id": "399ac525-ab77-445e-8943-e9600ce6f446",
+    "name": "Verilog RTL Debugger - Batch 1 Combinational (2000)",
+    "status": "running"
+  },
+  "batch2_seq_fsm": {
+    "id": "c0084ddd-fb2e-471b-a4ae-4e664d865c28",
+    "name": "Verilog RTL Debugger - Batch 2 Sequential & FSM (2000)",
+    "status": "running"
+  },
+  "batch3_subsystems": {
+    "id": "e14904d4-5b1a-4e83-9b70-ab52208d4bb6",
+    "name": "Verilog RTL Debugger - Batch 3 Subsystems & Protocols (2000)",
+    "status": "running"
+  }
+}

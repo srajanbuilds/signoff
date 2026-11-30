@@ -1,0 +1,30 @@
+﻿# Secrets & environment
+.env
+*.key
+*.pem
+
+# Model weights & archives (hosted on Hugging Face)
+v1_lora/
+*.tgz
+*.safetensors
+*.bin
+*.pt
+
+# Large raw / merged training datasets & predictions
+verilog_train_*.jsonl
+*batch4*.jsonl
+raw_*.jsonl
+preds_*.jsonl
+
+# Simulation & Python build artifacts
+*.vvp
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+
+batch*.jsonl
+verilog_pilot_*.jsonl
+
+batch*.jsonl
+verilog_pilot_*.jsonl
