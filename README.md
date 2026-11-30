@@ -18,6 +18,7 @@
 ## Artifacts
 
 * **Signoff-120B-v1 (LoRA):** [MishraJi1204/signoff-120b-v1-lora](https://huggingface.co/MishraJi1204/signoff-120b-v1-lora)
+- **Kaggle Models (`v1-lora`):** https://www.kaggle.com/models/mishraji1204/signoff-120b-v1
 * **Signoff-Bench-60 (Benchmark):** [MishraJi1204/signoff-bench-60](https://huggingface.co/datasets/MishraJi1204/signoff-bench-60) (60 Verilog-2001 problems: 20 Combinational, 20 Sequential, 20 Protocols)
 
 ## Results
